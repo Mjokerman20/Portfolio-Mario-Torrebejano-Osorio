@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "marietemenu.client.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "PlayerTranslucentMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
